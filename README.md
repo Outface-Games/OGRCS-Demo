@@ -1,5 +1,3 @@
-<img width="600" height="310" alt="medieval-10v10-battle-unreal-engine-5" src="https://github.com/user-attachments/assets/991c6a6f-3ac5-430e-a971-8a0b6cd8e0b0" />
-
 # OG Realistic Combat System: Free Playable Demo
 
 Free playable demo of **OG Realistic Combat System**, a complete medieval combat system for Unreal Engine 5. Fight AI opponents with swords, axes, spears, shields, bows and crossbows in first or third person, from a duel to a 10v10 battle.
@@ -11,6 +9,8 @@ Free playable demo of **OG Realistic Combat System**, a complete medieval combat
 3. Press H in the game to show or hide all controls.
 
 Windows may show a warning because the file is not signed. Click "More info" and then "Run anyway".
+
+<img width="600" height="310" alt="medieval-10v10-battle-unreal-engine-5" src="https://github.com/user-attachments/assets/991c6a6f-3ac5-430e-a971-8a0b6cd8e0b0" />
 
 ## What you can try
 
