@@ -4,7 +4,7 @@
 
 Free playable demo of **OG Realistic Combat System**, a complete medieval combat system for Unreal Engine 5. Fight AI opponents with swords, axes, spears, shields, bows and crossbows in first or third person, from a duel to a 10v10 battle.
 
-## ⬇️ [Download the demo for Windows](https://github.com/OutfaceGames/OGRCS-Demo/releases/latest/download/OGRCS_Demo.zip) (about 1 GB)
+## ⬇️ [Download the demo for Windows](https://github.com/Outface-Games/OGRCS-Demo/releases/latest/download/OGRCS_Demo.zip) (about 1 GB)
 
 1. Unzip the file.
 2. Run `CombatSystemDev.exe`.
