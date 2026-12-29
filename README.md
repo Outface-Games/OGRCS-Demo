@@ -1,4 +1,4 @@
-<img width="750" height="415" alt="medieval-10v10-battle-unreal-engine-5" src="https://github.com/user-attachments/assets/991c6a6f-3ac5-430e-a971-8a0b6cd8e0b0" />
+<img width="600" height="310" alt="medieval-10v10-battle-unreal-engine-5" src="https://github.com/user-attachments/assets/991c6a6f-3ac5-430e-a971-8a0b6cd8e0b0" />
 
 # OG Realistic Combat System: Free Playable Demo
 
